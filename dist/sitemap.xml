@@ -265,61 +265,13 @@
     </image:image>
   </url>
   <url>
-    <loc>https://nabili-air.be/air/regios/aalter/</loc>
-    <image:image>
-      <image:loc>https://nabili-air.be/assets/marleo-original.svg</image:loc>
-    </image:image>
-  </url>
-  <url>
     <loc>https://nabili-air.be/air/regios/antwerpen/</loc>
     <image:image>
       <image:loc>https://nabili-air.be/assets/marleo-original.svg</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://nabili-air.be/air/regios/deinze/</loc>
-    <image:image>
-      <image:loc>https://nabili-air.be/assets/marleo-original.svg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nabili-air.be/air/regios/eeklo/</loc>
-    <image:image>
-      <image:loc>https://nabili-air.be/assets/marleo-original.svg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nabili-air.be/air/regios/evergem/</loc>
-    <image:image>
-      <image:loc>https://nabili-air.be/assets/marleo-original.svg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nabili-air.be/air/regios/gent/</loc>
-    <image:image>
-      <image:loc>https://nabili-air.be/assets/marleo-original.svg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nabili-air.be/air/regios/lievegem/</loc>
-    <image:image>
-      <image:loc>https://nabili-air.be/assets/marleo-original.svg</image:loc>
-    </image:image>
-  </url>
-  <url>
     <loc>https://nabili-air.be/air/regios/limburg/</loc>
-    <image:image>
-      <image:loc>https://nabili-air.be/assets/marleo-original.svg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nabili-air.be/air/regios/maldegem/</loc>
-    <image:image>
-      <image:loc>https://nabili-air.be/assets/marleo-original.svg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nabili-air.be/air/regios/nazareth-de-pinte/</loc>
     <image:image>
       <image:loc>https://nabili-air.be/assets/marleo-original.svg</image:loc>
     </image:image>
@@ -337,12 +289,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://nabili-air.be/air/regios/sint-martens-latem/</loc>
-    <image:image>
-      <image:loc>https://nabili-air.be/assets/marleo-original.svg</image:loc>
-    </image:image>
-  </url>
-  <url>
     <loc>https://nabili-air.be/air/regios/vlaams-brabant/</loc>
     <image:image>
       <image:loc>https://nabili-air.be/assets/marleo-original.svg</image:loc>
@@ -350,12 +296,6 @@
   </url>
   <url>
     <loc>https://nabili-air.be/air/regios/west-vlaanderen/</loc>
-    <image:image>
-      <image:loc>https://nabili-air.be/assets/marleo-original.svg</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nabili-air.be/air/regios/zulte/</loc>
     <image:image>
       <image:loc>https://nabili-air.be/assets/marleo-original.svg</image:loc>
     </image:image>
