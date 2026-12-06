@@ -31,7 +31,9 @@
     "related": [
       "nieuwbouw",
       "voorbereiding-spuitwerken",
-      "spuiten-of-rollen"
+      "spuiten-of-rollen",
+      "kleur-en-glansgraad",
+      "onderhoud-geschilderde-muren"
     ],
     "kind": "service",
     "sources": []
@@ -68,7 +70,8 @@
     "related": [
       "muren-en-plafonds",
       "voorbereiding-spuitwerken",
-      "projectaanvraag-spuitwerk"
+      "projectaanvraag-spuitwerk",
+      "planning-spuitwerken"
     ],
     "kind": "service",
     "sources": []
@@ -105,7 +108,9 @@
     "related": [
       "muren-en-plafonds",
       "nieuwbouw",
-      "voorbereiding-spuitwerken"
+      "voorbereiding-spuitwerken",
+      "planning-spuitwerken",
+      "spuitwerken-gemeenschappelijke-delen"
     ],
     "kind": "service",
     "sources": []
@@ -179,7 +184,9 @@
     "related": [
       "muren-en-plafonds",
       "kantoren-en-dokterspraktijken",
-      "projectaanvraag-spuitwerk"
+      "projectaanvraag-spuitwerk",
+      "kleur-en-glansgraad",
+      "keukenfronten-laten-lakken"
     ],
     "kind": "service",
     "sources": []
@@ -336,5 +343,250 @@
     ],
     "kind": "guide",
     "sources": []
+  },
+  {
+    "slug": "kleur-en-glansgraad",
+    "title": "Kleur en glansgraad kiezen voor spuitwerk",
+    "summary": "Zo bespreek je kleur, glansgraad en lichtinval voor muren, plafonds en lakwerk met Nabili Air. Bereid je keuze voor met stalen en foto’s van je ruimte.",
+    "image": "9112",
+    "sections": [
+      [
+        "Begin bij wat al in de ruimte aanwezig is",
+        "Leg de kleuren van vloer, raamprofielen, keuken en meubels naast elkaar voordat je een wandkleur kiest. Maak vervolgens een onderscheid tussen de grote vlakken en de details. Een doorlopende kleur op muren en plafond geeft een andere indruk dan een plafond dat afzonderlijk wordt afgewerkt. Noteer welke onderdelen voor jou samen één geheel moeten vormen."
+      ],
+      [
+        "Bekijk je keuze in het licht van de kamer",
+        "Neem een kleurstaal mee naar de ruimte en bekijk het op verschillende momenten van de dag. Vergelijk ook het effect onder de verlichting die je er werkelijk gebruikt. Een foto op een telefoon helpt om een sfeer te bespreken, maar beeldschermen en camera’s geven kleuren niet exact weer. Bewaar de gekozen kleurnaam of kleurcode bij de afspraken."
+      ],
+      [
+        "Bespreek glans en dagelijks gebruik samen",
+        "De gewenste uitstraling en het onderhoud horen bij dezelfde materiaalkeuze. BOSS paints benadrukt dat reinigbaarheid afhangt van de gebruikte verf en dat er ook matte, reinigbare systemen bestaan. Vermeld daarom welke wanden vaker worden aangeraakt of schoongemaakt. Voor deuren en kastfronten bespreken we de glansgraad afzonderlijk van die van de muren."
+      ],
+      [
+        "Maak de keuze per oppervlak concreet",
+        "Schrijf per ruimte op wat wordt afgewerkt, welke kleur je verkiest en of de glansgraad al gekozen is. Vermeld ook de onderdelen die hun bestaande kleur behouden. Bij Nabili Air nemen we die keuzes mee bij het bespreken van het spuitwerk, zodat aansluitingen en overgangen vooraf duidelijk zijn."
+      ]
+    ],
+    "faq": [
+      [
+        "Kan dezelfde kleur op muur en deur anders ogen?",
+        "Ja, ondergrond, verfsoort, glansgraad en licht kunnen de indruk beïnvloeden. Bespreek daarom de combinatie van beide oppervlakken en beoordeel passende stalen."
+      ],
+      [
+        "Kan ik een kleur kiezen op basis van een foto?",
+        "Een foto is bruikbaar als sfeerreferentie. Bevestig de uiteindelijke keuze met een kleurcode en een staal in de ruimte."
+      ]
+    ],
+    "related": [
+      "muren-en-plafonds",
+      "lakwerk-deuren-maatmeubilair",
+      "onderhoud-geschilderde-muren"
+    ],
+    "checklist": [
+      "Foto’s bij daglicht en met de vaste verlichting",
+      "Stalen van vloer, keuken en raamprofielen",
+      "Gewenste kleur per muur, plafond en deur",
+      "Plekken die regelmatig gereinigd moeten worden"
+    ],
+    "sources": [
+      [
+        "Verfkeuze en reinigbaarheid bij BOSS paints",
+        "https://bosspaints.be/nl/professionele-vaktips/onderhoud-geverfde-muren"
+      ]
+    ],
+    "kind": "guide"
+  },
+  {
+    "slug": "planning-spuitwerken",
+    "title": "Spuitwerken plannen tijdens nieuwbouw of renovatie",
+    "summary": "Stem spuitwerk af op andere vakmensen, de beschikbaarheid van ruimtes en de ingebruikname. Deze checklist helpt je de planning met Nabili Air te bespreken.",
+    "image": "4857",
+    "sections": [
+      [
+        "Maak eerst een overzicht van de werkzones",
+        "Een volledige woning en een enkele kamer vragen een andere organisatie. Noteer per ruimte of ze leeg is, bewoond blijft of door andere vakmensen wordt gebruikt. Geef aan welke vloeren, ramen en vaste meubels al geplaatst zijn. Zo wordt duidelijk wat tijdens de uitvoering bereikbaar moet blijven en wat beschermd moet worden."
+      ],
+      [
+        "Stem af op de werkzaamheden die nog volgen",
+        "Deel de planning van de andere betrokken vakmensen. Denk aan pleisterwerk, elektriciteit, vloerwerken en de plaatsing van keuken of kasten. Een vermoedelijke einddatum alleen zegt weinig over de toestand van de werkzone. Bespreek ook wanneer de ondergrond beoordeeld kan worden en welke werkzaamheden daarna nog in dezelfde ruimte plaatsvinden."
+      ],
+      [
+        "Maak onderscheid tussen uitvoeren en opnieuw gebruiken",
+        "Vraag apart wanneer een volgende verflaag kan worden aangebracht, wanneer een ruimte opnieuw bruikbaar is en wanneer de afwerking gereinigd mag worden. Die momenten vallen niet noodzakelijk samen. De concrete afspraken volgen uit het gekozen product en de omstandigheden op de werf. Een vaste termijn voor elk spuitproject zou daarom geen betrouwbaar vertrekpunt zijn."
+      ],
+      [
+        "Leg de praktische afspraken vast",
+        "Spreek af wie toegang geeft en wie beslist wanneer er op de werf iets verandert. Vermeld een verhuisdatum of geplande opening al bij de aanvraag. Als de planning verschuift, geef dat tijdig door. We kunnen dan bespreken wat de verandering betekent voor voorbereiding, uitvoering en oplevering."
+      ]
+    ],
+    "faq": [
+      [
+        "Kan ik blijven wonen tijdens de werken?",
+        "Dat bespreken we aan de hand van de werkzones, de toegang en het gebruik van de woning. Geef vooraf aan welke ruimtes je dagelijks nodig hebt."
+      ],
+      [
+        "Hoeveel dagen duurt het spuitwerk?",
+        "Dat is afhankelijk van de oppervlakte, voorbereiding, gekozen afwerking en werfomstandigheden. Na beoordeling kan een projectspecifieke planning worden besproken."
+      ]
+    ],
+    "related": [
+      "nieuwbouw",
+      "appartementen",
+      "voorbereiding-spuitwerken"
+    ],
+    "checklist": [
+      "Overzicht van ruimtes en verdiepingen",
+      "Planning van de andere vakmensen",
+      "Contactpersoon voor toegang en wijzigingen",
+      "Gewenste datum van verhuis of ingebruikname"
+    ],
+    "sources": [],
+    "kind": "guide"
+  },
+  {
+    "slug": "onderhoud-geschilderde-muren",
+    "title": "Geschilderde muren onderhouden na spuitwerk",
+    "summary": "Bewaar je verfgegevens en stem de reiniging af op de aangebrachte afwerking. Lees welke onderhoudsafspraken je bij de oplevering van spuitwerk kunt vastleggen.",
+    "image": "5225",
+    "sections": [
+      [
+        "Bewaar meer dan alleen de kleurcode",
+        "Noteer de productnaam, kleur, glansgraad en de ruimte waar het product is gebruikt. Vraag bij oplevering ook de onderhoudsinstructies. Met die informatie kan een latere vraag over reinigen of bijwerken veel gerichter worden beantwoord. Een kleurcode op zichzelf vertelt niet welke verflaag op de muur staat."
+      ],
+      [
+        "Stem de reiniging af op de verflaag",
+        "Niet elke muurverf reageert hetzelfde op water of schoonmaakmiddelen. BOSS paints wijst erop dat de reinigbaarheid per verfsysteem verschilt en dat reinigen bij sommige verven glansverschillen kan veroorzaken. Volg daarom de instructies van het gebruikte product. Begin niet automatisch met een schuurspons of een sterk reinigingsmiddel."
+      ],
+      [
+        "Bespreek een vlek voordat je intensief gaat reinigen",
+        "Maak een overzichtsfoto en een detailfoto van de plek. Vermeld waardoor de vlek vermoedelijk ontstond en wat je al hebt geprobeerd. Vraag welke werkwijze past bij de afwerking en vanaf wanneer de verflaag gereinigd mag worden. Zo voorkom je dat een onderhoudsvraag onduidelijk wordt doordat meerdere middelen na elkaar zijn gebruikt."
+      ],
+      [
+        "Bijwerken vraagt een beoordeling van het geheel",
+        "Een plaatselijke beschadiging kan een andere aanpak vragen dan een vuile muur. Stuur ook een foto van de volledige wand en vermeld hoe het licht erop valt. Een kleine herstelling is niet vanzelf onzichtbaar. Bij een advies over bijwerken kijken we daarom naar de bestaande laag en het zichtbare vlak, naast de beschadiging zelf."
+      ]
+    ],
+    "faq": [
+      [
+        "Kan ik een pas geschilderde muur meteen afwassen?",
+        "Vraag eerst wanneer reinigen is toegestaan voor de aangebrachte verf. Een oppervlak dat droog aanvoelt, is niet automatisch klaar voor intensieve reiniging."
+      ],
+      [
+        "Welke gegevens zijn nuttig bij een onderhoudsvraag?",
+        "Productnaam, kleurcode, glansgraad, uitvoeringsdatum en foto’s van de plek en de volledige wand helpen om gericht advies te geven."
+      ]
+    ],
+    "related": [
+      "muren-en-plafonds",
+      "kleur-en-glansgraad",
+      "planning-spuitwerken"
+    ],
+    "checklist": [
+      "Productnaam, kleurcode en glansgraad bewaren",
+      "Moment van eerste reiniging afspreken",
+      "Geschikte middelen navragen",
+      "Beschadigingen fotograferen vóór het bijwerken"
+    ],
+    "sources": [
+      [
+        "Onderhoud van geverfde muren bij BOSS paints",
+        "https://bosspaints.be/nl/professionele-vaktips/onderhoud-geverfde-muren"
+      ]
+    ],
+    "kind": "guide"
+  },
+  {
+    "slug": "keukenfronten-laten-lakken",
+    "title": "Keukenfronten laten lakken, wat bekijk je vooraf?",
+    "summary": "Bestaande keukenfronten opnieuw laten afwerken? Nabili Air bespreekt de ondergrond, de staat van de fronten en het gewenste lakwerk voor jouw keuken.",
+    "image": "0132",
+    "sections": [
+      [
+        "Bepaal welke onderdelen bij de aanvraag horen",
+        "Maak een overzicht van deuren, ladefronten, zichtzijden, plinten en andere zichtbare onderdelen. Een nieuwe kleur op alleen de fronten kan anders uitpakken dan een afwerking van alle zichtbare delen. Vermeld welke onderdelen behouden blijven en stuur foto’s met gesloten én geopende kastdeuren."
+      ],
+      [
+        "Laat de bestaande ondergrond beoordelen",
+        "Geef door welk materiaal of welke bestaande afwerking bekend is. Foto’s van beschadigde randen, loszittende lagen en de omgeving van grepen zijn nuttig. Op basis daarvan kunnen we bepalen welke bijkomende beoordeling nodig is. Niet ieder front is zonder voorbereiding geschikt om opnieuw af te werken."
+      ],
+      [
+        "Bespreek kleur, grepen en zichtbare randen",
+        "Een verandering van grepen kan ook een verandering van boorgaten betekenen. Geef zulke plannen door vóór het lakwerk wordt besproken. Maak duidelijk of binnenzijden en randen deel uitmaken van je vraag. Bekijk de gewenste kleur samen met het werkblad, de spatwand en de vloer die behouden blijven."
+      ],
+      [
+        "Leg demontage en gebruik van de keuken vast",
+        "Spreek af wie onderdelen losmaakt en terugplaatst en welke delen ter plaatse worden afgewerkt. Vraag wat dat betekent voor de bereikbaarheid en het gebruik van de keuken. De aanpak en planning worden bepaald na beoordeling van de opdracht. Bij oplevering zijn de gebruiks- en onderhoudsafspraken onderdeel van het gesprek."
+      ]
+    ],
+    "faq": [
+      [
+        "Kan elke keuken opnieuw gelakt worden?",
+        "De bestaande ondergrond, staat van de onderdelen en voorbereiding moeten eerst beoordeeld worden. Een foto is een eerste hulpmiddel, geen definitieve geschiktheidsbeoordeling."
+      ],
+      [
+        "Moeten de fronten gedemonteerd worden?",
+        "Dat hangt af van de gekozen uitvoering. Bespreek vooraf welke onderdelen worden verwijderd en wie demontage en montage opneemt."
+      ]
+    ],
+    "related": [
+      "lakwerk-deuren-maatmeubilair",
+      "kleur-en-glansgraad",
+      "projectaanvraag-spuitwerk"
+    ],
+    "checklist": [
+      "Aantal deuren, ladefronten en zichtzijden",
+      "Foto’s van randen en beschadigingen",
+      "Plannen voor nieuwe grepen of beslag",
+      "Afspraken over demontage en montage"
+    ],
+    "sources": [],
+    "kind": "guide"
+  },
+  {
+    "slug": "spuitwerken-gemeenschappelijke-delen",
+    "title": "Spuitwerken in gemeenschappelijke delen voorbereiden",
+    "summary": "Een traphal, inkom of gang laten afwerken? Bereid het overleg tussen syndicus, bewoners en Nabili Air voor met duidelijke werkzones en toegangsafspraken.",
+    "image": "4861",
+    "sections": [
+      [
+        "Beschrijf de opdracht per zone",
+        "Maak onderscheid tussen inkom, traphallen, gangen en andere gemeenschappelijke ruimtes. Geef per zone aan welke muren, plafonds en eventuele deuren in de aanvraag zitten. Voeg foto’s toe van de aansluitingen op vloeren, liftdeuren en leuningen. Een duidelijk overzicht helpt om te bespreken wat wordt afgewerkt en wat bescherming nodig heeft."
+      ],
+      [
+        "Werk met één aanspreekpunt",
+        "Vermeld wie namens het gebouw de afspraken opvolgt. Voor een concrete aanvraag is het nuttig dat de gekozen kleuren en de omvang van het werk duidelijk zijn. Als beslissingen nog genomen moeten worden, geef aan wanneer dat overleg voorzien is. We stemmen de praktische bespreking af met de contactpersoon die de opdracht opvolgt."
+      ],
+      [
+        "Bespreek doorgang en informatie aan bewoners",
+        "Gemeenschappelijke ruimtes worden door verschillende mensen gebruikt. Bespreek vooraf hoe toegang, werkzones en communicatie aan bewoners georganiseerd worden. Vermeld momenten waarop er veel passage is of leveranciers worden verwacht. De mogelijke fasering wordt bekeken op basis van de werkelijke indeling van het gebouw."
+      ],
+      [
+        "Maak de oplevering en nazorg duidelijk",
+        "Spreek af wie aanwezig is om het uitgevoerde werk te bekijken en waar de product- en kleurgegevens bewaard worden. Dat helpt ook bij latere onderhoudsvragen of beschadigingen. Voeg de afspraken per zone samen in het projectoverzicht, zodat toekomstige vragen aan dezelfde informatie kunnen worden gekoppeld."
+      ]
+    ],
+    "faq": [
+      [
+        "Kunnen bewoners het gebouw blijven gebruiken?",
+        "Dat vraagt afspraken over werkzones en toegang. De mogelijkheden worden per gebouw bekeken voordat een uitvoering wordt vastgelegd."
+      ],
+      [
+        "Wie dient de aanvraag het best in?",
+        "Een contactpersoon die de afgesproken opdracht kan toelichten en de toegang en communicatie kan opvolgen, bijvoorbeeld de syndicus of projectverantwoordelijke."
+      ]
+    ],
+    "related": [
+      "appartementen",
+      "planning-spuitwerken",
+      "onderhoud-geschilderde-muren"
+    ],
+    "checklist": [
+      "Verdiepingen en werkzones beschrijven",
+      "Contactpersoon voor het gebouw bepalen",
+      "Kleurkeuze en omvang van de opdracht verzamelen",
+      "Toegang en bewonerscommunicatie bespreken"
+    ],
+    "sources": [],
+    "kind": "guide"
   }
 ]
